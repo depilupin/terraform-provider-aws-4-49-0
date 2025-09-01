@@ -1,0 +1,11 @@
+name: PoC - Safe Execution Test
+
+on:
+  pull_request_target:
+
+jobs:
+  poc:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Proof of Execution
+        run: echo "✅ Hello World from base repository context"
